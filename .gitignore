@@ -1,0 +1,8 @@
+# Source material — Moran's drafts and the original photo.
+# The photo the site actually uses is committed at assets/moran.jpg.
+material/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
